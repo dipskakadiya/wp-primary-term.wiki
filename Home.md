@@ -81,8 +81,8 @@ $after    : After link [ Optional ] .
 
 `wppt_get_primary_term( $taxonomy, $id );`
 
-$taxonomy : Taxonomy name.
-$id       : Post ID or post object. Defaults to global $post [ Optional ] . 
+$taxonomy : Taxonomy name.  
+$id       : Post ID or post object. Defaults to global $post [ Optional ].  
 
 ### Get a post Primary term Id
 
