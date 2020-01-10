@@ -74,8 +74,8 @@ $main_query = new WP_Query( $args );
 
 $taxonomy : Taxonomy name.  
 $id       : Post ID or post object. Defaults to global $post [ Optional ] .   
-$before   : Before link [ Optional ] . 
-$after    : After link [ Optional ] . 
+$before   : Before link [ Optional ].   
+$after    : After link [ Optional ].   
 
 ### Get a post Primary term object
 
@@ -88,8 +88,8 @@ $id       : Post ID or post object. Defaults to global $post [ Optional ].
 
 `wppt_get_primary_term_id( $taxonomy, $id );`
 
-$taxonomy : Taxonomy name.
-$id       : Post ID or post object. Defaults to global $post [ Optional ] . 
+$taxonomy : Taxonomy name.  
+$id       : Post ID or post object. Defaults to global $post [ Optional ].   
 
 ### Get taxonomy array which are support primary term
 `wppt_get_primary_taxonomies();`
